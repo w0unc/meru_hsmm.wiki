@@ -1,4 +1,4 @@
-# meru_hsmm
+# Meru HSMM Project
 We have a bunch of Meru AP's that were donated to our club. This project exists to serve as a repository of any information we obtain during our quest to shoehorn OpenWrt on the hardware.
 
 Notes:
