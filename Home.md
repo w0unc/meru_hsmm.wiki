@@ -28,3 +28,6 @@ Hardware Specs: Models AP332i/AP332e (internal antenna/external antenna)
 
 
 Written by mixadj
+
+
+testing discord push with this update.
