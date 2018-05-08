@@ -23,8 +23,22 @@ Hardware Specs: Models AP332i/AP332e (internal antenna/external antenna)
 * Internal I/O
     * Mini PCIE (X2) | 2.4 Ghz and 5 Ghz radios (3x3)
 
+* JTAG (J5) 
 
-
-
-
-Written by mixadj
+Pin	  
+1	TDO  
+2	QACK  
+3	TDI	  
+4	TRST  
+5	HALTED	  
+6	VREF  
+7	TCK	  
+8	-    
+9	TMS	  
+10	-  
+11	SRST	  
+12	GND  
+13	HRST	  
+14	-  
+15	CKSTP	  
+16	GND  
